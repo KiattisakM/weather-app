@@ -1,0 +1,479 @@
+{
+  "designSystem": {
+    "name": "Cursor AI Precise Design System",
+    "version": "2.0.0",
+    "description": "Element-specific styling rules with exact color mapping and context-aware applications",
+    
+    "colorPalette": {
+      "extracted": {
+        "gradients": {
+          "heroBackground": {
+            "type": "linear",
+            "angle": "135deg",
+            "stops": [
+              { "color": "#8B5CF6", "position": "0%" },
+              { "color": "#EC4899", "position": "25%" },
+              { "color": "#F59E0B", "position": "50%" },
+              { "color": "#10B981", "position": "75%" },
+              { "color": "#3B82F6", "position": "100%" }
+            ]
+          },
+          "cardAccent": {
+            "type": "linear",
+            "angle": "45deg",
+            "stops": [
+              { "color": "#6366F1", "position": "0%" },
+              { "color": "#8B5CF6", "position": "100%" }
+            ]
+          },
+          "featureCardGradient": {
+            "type": "linear",
+            "angle": "135deg",
+            "stops": [
+              { "color": "#EC4899", "position": "0%" },
+              { "color": "#F59E0B", "position": "50%" },
+              { "color": "#10B981", "position": "100%" }
+            ]
+          }
+        },
+        "solid": {
+          "black": "#000000",
+          "darkGray": "#0A0A0A",
+          "mediumGray": "#1A1A1A",
+          "lightGray": "#2A2A2A",
+          "borderGray": "#333333",
+          "textPrimary": "#FFFFFF",
+          "textSecondary": "#A1A1AA",
+          "textMuted": "#6B7280",
+          "codeBackground": "#1E1E1E",
+          "white": "#FFFFFF",
+          "transparentWhite10": "rgba(255, 255, 255, 0.1)",
+          "transparentWhite20": "rgba(255, 255, 255, 0.2)",
+          "transparentBlack80": "rgba(0, 0, 0, 0.8)"
+        }
+      }
+    },
+
+    "elementStyling": {
+      "pageBackground": {
+        "selector": "body, html",
+        "background": "#000000",
+        "DO_NOT": ["Apply gradients to main background", "Use any other background color"]
+      },
+
+      "heroSection": {
+        "selector": ".hero-section",
+        "background": "linear-gradient(135deg, #8B5CF6 0%, #EC4899 25%, #F59E0B 50%, #10B981 75%, #3B82F6 100%)",
+        "padding": "6rem 2rem",
+        "borderRadius": "0px",
+        "DO_NOT": ["Apply this gradient to any other element", "Use rounded corners on hero section"]
+      },
+
+      "navigationHeader": {
+        "selector": ".navigation-header",
+        "background": "rgba(0, 0, 0, 0.8)",
+        "backdropFilter": "blur(12px)",
+        "border": "none",
+        "borderBottom": "1px solid #333333",
+        "height": "64px",
+        "states": {
+          "default": {
+            "background": "rgba(0, 0, 0, 0.8)"
+          }
+        },
+        "DO_NOT": ["Add gradients to navigation", "Use solid black background"]
+      },
+
+      "navigationLogo": {
+        "selector": ".nav-logo",
+        "color": "#FFFFFF",
+        "fontSize": "1.5rem",
+        "fontWeight": "700",
+        "background": "none",
+        "DO_NOT": ["Apply gradients to logo text", "Use colored backgrounds"]
+      },
+
+      "navigationLinks": {
+        "selector": ".nav-link",
+        "color": "#A1A1AA",
+        "fontSize": "0.875rem",
+        "fontWeight": "500",
+        "background": "none",
+        "textDecoration": "none",
+        "states": {
+          "hover": {
+            "color": "#FFFFFF"
+          }
+        },
+        "DO_NOT": ["Use gradient text", "Add background colors", "Use underlines"]
+      },
+
+      "heroTitle": {
+        "selector": ".hero-title",
+        "color": "#FFFFFF",
+        "fontSize": "4.5rem",
+        "fontWeight": "800",
+        "lineHeight": "1.1",
+        "background": "none",
+        "textAlign": "center",
+        "DO_NOT": ["Apply gradient text effects", "Use colored backgrounds", "Apply text shadows"]
+      },
+
+      "heroSubtitle": {
+        "selector": ".hero-subtitle",
+        "color": "#E5E7EB",
+        "fontSize": "1.25rem",
+        "fontWeight": "400",
+        "background": "none",
+        "textAlign": "center",
+        "DO_NOT": ["Use bright white text", "Apply gradients", "Use bold weights"]
+      },
+
+      "primaryButton": {
+        "selector": ".btn-primary",
+        "background": "#FFFFFF",
+        "color": "#000000",
+        "border": "none",
+        "borderRadius": "8px",
+        "padding": "12px 24px",
+        "fontSize": "0.875rem",
+        "fontWeight": "600",
+        "boxShadow": "none",
+        "states": {
+          "hover": {
+            "background": "#F3F4F6",
+            "transform": "translateY(-2px)"
+          },
+          "active": {
+            "background": "#E5E7EB",
+            "transform": "translateY(0px)"
+          }
+        },
+        "DO_NOT": ["Use gradients on primary buttons", "Add colored borders", "Use white text"]
+      },
+
+      "secondaryButton": {
+        "selector": ".btn-secondary",
+        "background": "rgba(255, 255, 255, 0.1)",
+        "color": "#FFFFFF",
+        "border": "1px solid rgba(255, 255, 255, 0.2)",
+        "borderRadius": "8px",
+        "padding": "12px 24px",
+        "fontSize": "0.875rem",
+        "fontWeight": "600",
+        "backdropFilter": "blur(10px)",
+        "states": {
+          "hover": {
+            "background": "rgba(255, 255, 255, 0.2)",
+            "borderColor": "rgba(255, 255, 255, 0.3)"
+          }
+        },
+        "DO_NOT": ["Use solid backgrounds", "Apply gradients", "Remove backdrop filter"]
+      },
+
+      "featureCards": {
+        "selector": ".feature-card",
+        "background": "rgba(255, 255, 255, 0.02)",
+        "border": "1px solid rgba(255, 255, 255, 0.1)",
+        "borderRadius": "16px",
+        "padding": "32px",
+        "backdropFilter": "blur(10px)",
+        "boxShadow": "none",
+        "states": {
+          "hover": {
+            "background": "rgba(255, 255, 255, 0.05)",
+            "borderColor": "rgba(255, 255, 255, 0.2)",
+            "transform": "translateY(-4px)"
+          }
+        },
+        "DO_NOT": ["Apply gradients to card backgrounds", "Use solid colors", "Add drop shadows"]
+      },
+
+      "featureCardIcons": {
+        "selector": ".feature-card-icon",
+        "background": "linear-gradient(135deg, #EC4899 0%, #F59E0B 50%, #10B981 100%)",
+        "width": "48px",
+        "height": "48px",
+        "borderRadius": "12px",
+        "display": "flex",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "iconColor": "#FFFFFF",
+        "DO_NOT": ["Use solid backgrounds on icons", "Apply gradients to icon paths", "Use transparent backgrounds"]
+      },
+
+      "featureCardTitles": {
+        "selector": ".feature-card-title",
+        "color": "#FFFFFF",
+        "fontSize": "1.5rem",
+        "fontWeight": "700",
+        "marginBottom": "12px",
+        "background": "none",
+        "DO_NOT": ["Apply gradients to text", "Use secondary text colors"]
+      },
+
+      "featureCardDescriptions": {
+        "selector": ".feature-card-description",
+        "color": "#A1A1AA",
+        "fontSize": "1rem",
+        "fontWeight": "400",
+        "lineHeight": "1.6",
+        "background": "none",
+        "DO_NOT": ["Use bright white text", "Apply gradients"]
+      },
+
+      "codeEditor": {
+        "selector": ".code-editor",
+        "background": "#1E1E1E",
+        "border": "1px solid #333333",
+        "borderRadius": "8px",
+        "fontFamily": "JetBrains Mono, monospace",
+        "fontSize": "14px",
+        "lineHeight": "1.5",
+        "padding": "16px",
+        "DO_NOT": ["Use gradients on editor background", "Apply blur effects", "Use bright borders"]
+      },
+
+      "codeEditorLineNumbers": {
+        "selector": ".code-line-number",
+        "color": "#6B7280",
+        "fontSize": "14px",
+        "fontFamily": "JetBrains Mono, monospace",
+        "textAlign": "right",
+        "paddingRight": "16px",
+        "width": "48px",
+        "background": "none",
+        "DO_NOT": ["Use bright colors", "Apply backgrounds"]
+      },
+
+      "codeEditorText": {
+        "selector": ".code-text",
+        "color": "#E5E7EB",
+        "fontSize": "14px",
+        "fontFamily": "JetBrains Mono, monospace",
+        "background": "none",
+        "syntaxColors": {
+          "keyword": "#569CD6",
+          "string": "#CE9178",
+          "comment": "#6A9955",
+          "function": "#DCDCAA",
+          "variable": "#9CDCFE",
+          "number": "#B5CEA8"
+        },
+        "DO_NOT": ["Use gradients on code text", "Apply background colors to individual tokens"]
+      },
+
+      "companyLogos": {
+        "selector": ".company-logo",
+        "filter": "grayscale(100%) opacity(0.6)",
+        "height": "32px",
+        "background": "none",
+        "states": {
+          "hover": {
+            "filter": "grayscale(0%) opacity(1)"
+          }
+        },
+        "DO_NOT": ["Apply gradients to logos", "Use colored backgrounds", "Remove grayscale filter by default"]
+      },
+
+      "testimonialCards": {
+        "selector": ".testimonial-card",
+        "background": "rgba(255, 255, 255, 0.05)",
+        "border": "1px solid rgba(255, 255, 255, 0.1)",
+        "borderRadius": "12px",
+        "padding": "24px",
+        "backdropFilter": "blur(10px)",
+        "DO_NOT": ["Use gradients on testimonial backgrounds", "Apply drop shadows", "Use solid colors"]
+      },
+
+      "testimonialAvatars": {
+        "selector": ".testimonial-avatar",
+        "width": "48px",
+        "height": "48px",
+        "borderRadius": "50%",
+        "border": "2px solid transparent",
+        "background": "linear-gradient(135deg, #6366F1, #8B5CF6) border-box",
+        "DO_NOT": ["Use solid border colors", "Apply gradients to avatar images"]
+      },
+
+      "testimonialText": {
+        "selector": ".testimonial-text",
+        "color": "#E5E7EB",
+        "fontSize": "0.875rem",
+        "fontWeight": "400",
+        "lineHeight": "1.6",
+        "background": "none",
+        "DO_NOT": ["Use bright white text", "Apply gradients"]
+      },
+
+      "testimonialAuthor": {
+        "selector": ".testimonial-author",
+        "color": "#FFFFFF",
+        "fontSize": "0.875rem",
+        "fontWeight": "600",
+        "background": "none",
+        "DO_NOT": ["Use secondary text colors", "Apply gradients"]
+      },
+
+      "testimonialCompany": {
+        "selector": ".testimonial-company",
+        "color": "#6B7280",
+        "fontSize": "0.75rem",
+        "fontWeight": "400",
+        "background": "none",
+        "DO_NOT": ["Use bright colors", "Apply gradients"]
+      },
+
+      "sectionTitles": {
+        "selector": ".section-title",
+        "color": "#FFFFFF",
+        "fontSize": "3rem",
+        "fontWeight": "800",
+        "textAlign": "center",
+        "marginBottom": "16px",
+        "background": "none",
+        "DO_NOT": ["Apply gradient text effects", "Use colored backgrounds"]
+      },
+
+      "sectionSubtitles": {
+        "selector": ".section-subtitle",
+        "color": "#A1A1AA",
+        "fontSize": "1.125rem",
+        "fontWeight": "400",
+        "textAlign": "center",
+        "background": "none",
+        "DO_NOT": ["Use bright white text", "Apply gradients"]
+      },
+
+      "chatInterface": {
+        "selector": ".chat-interface",
+        "background": "rgba(255, 255, 255, 0.02)",
+        "border": "1px solid rgba(255, 255, 255, 0.1)",
+        "borderRadius": "12px",
+        "backdropFilter": "blur(10px)",
+        "padding": "16px",
+        "DO_NOT": ["Use gradients on chat background", "Apply drop shadows"]
+      },
+
+      "chatMessages": {
+        "selector": ".chat-message",
+        "background": "rgba(255, 255, 255, 0.05)",
+        "border": "none",
+        "borderRadius": "8px",
+        "padding": "12px 16px",
+        "marginBottom": "8px",
+        "color": "#E5E7EB",
+        "fontSize": "0.875rem",
+        "DO_NOT": ["Use gradients on message bubbles", "Apply borders"]
+      },
+
+      "footerContainer": {
+        "selector": ".footer",
+        "background": "#000000",
+        "padding": "64px 32px 32px",
+        "borderTop": "1px solid #333333",
+        "DO_NOT": ["Apply gradients to footer", "Use blur effects"]
+      },
+
+      "footerLinks": {
+        "selector": ".footer-link",
+        "color": "#6B7280",
+        "fontSize": "0.875rem",
+        "fontWeight": "400",
+        "textDecoration": "none",
+        "background": "none",
+        "states": {
+          "hover": {
+            "color": "#A1A1AA"
+          }
+        },
+        "DO_NOT": ["Use bright colors", "Apply gradients", "Add underlines"]
+      },
+
+      "footerSectionTitles": {
+        "selector": ".footer-section-title",
+        "color": "#FFFFFF",
+        "fontSize": "0.875rem",
+        "fontWeight": "600",
+        "marginBottom": "16px",
+        "background": "none",
+        "DO_NOT": ["Use secondary text colors", "Apply gradients"]
+      }
+    },
+
+    "layoutRules": {
+      "containers": {
+        "maxWidth": "1280px",
+        "margin": "0 auto",
+        "padding": "0 32px"
+      },
+      "spacing": {
+        "sectionGap": "128px",
+        "elementGap": "32px",
+        "cardGap": "24px"
+      },
+      "grid": {
+        "featureCards": "repeat(3, 1fr)",
+        "testimonials": "masonry",
+        "companyLogos": "repeat(5, 1fr)"
+      }
+    },
+
+    "animations": {
+      "cardHover": {
+        "property": "transform, background-color, border-color",
+        "duration": "0.3s",
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      "buttonHover": {
+        "property": "transform, background-color",
+        "duration": "0.2s",
+        "easing": "ease-out"
+      },
+      "logoHover": {
+        "property": "filter",
+        "duration": "0.3s",
+        "easing": "ease-in-out"
+      }
+    },
+
+    "breakpoints": {
+      "sm": "640px",
+      "md": "768px",
+      "lg": "1024px",
+      "xl": "1280px"
+    },
+
+    "globalRules": {
+      "DO_NOT_APPLY": [
+        "Gradients to text elements (except specific icon backgrounds)",
+        "Drop shadows to any elements",
+        "Solid colors to card backgrounds",
+        "Gradients to main page background",
+        "Bright colors to secondary text",
+        "Underlines to navigation links",
+        "Borders to primary buttons",
+        "Solid backgrounds to secondary buttons"
+      ],
+      "ALWAYS_APPLY": [
+        "Backdrop blur to transparent elements",
+        "Subtle hover animations to interactive elements",
+        "Proper text hierarchy with specified colors",
+        "Consistent border radius values",
+        "Transparent overlays for glass effect"
+      ]
+    },
+
+    "accessibilityRules": {
+      "contrastRatios": {
+        "primaryText": "21:1 (white on black)",
+        "secondaryText": "7:1 (gray on black)",
+        "mutedText": "4.5:1 (minimum)"
+      },
+      "focusStates": {
+        "outline": "2px solid #6366F1",
+        "outlineOffset": "2px"
+      }
+    }
+  }
+}
